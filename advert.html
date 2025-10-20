@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Advertise Your Skills</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>Advertise Your Construction Experience</h1>
+  </header>
+
+  <form action="save_advert.php" method="POST" id="advertForm">
+    <label>Name:</label>
+    <input type="text" name="name" required>
+
+    <label>Skill Type:</label>
+    <select name="skill" required>
+      <option value="">Select your main skill</option>
+      <option>Plumber</option>
+      <option>Bricklayer</option>
+      <option>Electrician</option>
+      <option>Painter</option>
+      <option>General Builder</option>
+    </select>
+
+    <label>Experience Description:</label>
+    <textarea name="experience" rows="5" required></textarea>
+
+    <label>Contact Info (Phone/Email):</label>
+    <input type="text" name="contact" required>
+
+    <button type="submit">Submit Advertisement</button>
+  </form>
+</body>
+</html>
